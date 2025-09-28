@@ -1,0 +1,26 @@
+name: norske_eventyr_barnesanger
+description: En enkel barneapp med norske eventyr og barnesanger (offline).
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/content/tales.json
+    - assets/content/songs.json
+    - assets/images/background.png
+    - assets/images/background1.png
+    - assets/images/background2.png
